@@ -1,0 +1,329 @@
+{
+  "versions": {
+    "node": "v22.24.0",
+    "astro": "7.5.0",
+    "next": "16.5.1",
+    "react": "19.3.1"
+  },
+  "nodeModules": {
+    "astro": {
+      "files": 9961,
+      "bytes": 149720495
+    },
+    "next": {
+      "files": 11072,
+      "bytes": 459635406
+    }
+  },
+  "runs": [
+    {
+      "postCount": 100,
+      "astro": {
+        "buildTimesMs": [
+          2385,
+          2016,
+          2010
+        ],
+        "medianMs": 2016,
+        "output": {
+          "files": 105,
+          "bytes": 709425
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 4318,
+            "htmlGzip": 1515,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 4318,
+            "totalTransferGzip": 1515
+          },
+          "post": {
+            "htmlRaw": 3879,
+            "htmlGzip": 2061,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 3879,
+            "totalTransferGzip": 2061
+          },
+          "blog": {
+            "htmlRaw": 96374,
+            "htmlGzip": 7004,
+            "jsCount": 3,
+            "jsRaw": 222033,
+            "jsGzip": 69533,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 318407,
+            "totalTransferGzip": 76537
+          }
+        }
+      },
+      "next": {
+        "buildTimesMs": [
+          2961,
+          2853,
+          2886
+        ],
+        "medianMs": 2886,
+        "output": {
+          "files": 424,
+          "bytes": 3169492
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 11797,
+            "htmlGzip": 2740,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 585085,
+            "totalTransferGzip": 179619
+          },
+          "post": {
+            "htmlRaw": 11422,
+            "htmlGzip": 3462,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 584710,
+            "totalTransferGzip": 180341
+          },
+          "blog": {
+            "htmlRaw": 85480,
+            "htmlGzip": 6197,
+            "jsCount": 7,
+            "jsRaw": 573231,
+            "jsGzip": 177017,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 660234,
+            "totalTransferGzip": 183886
+          }
+        }
+      }
+    },
+    {
+      "postCount": 500,
+      "astro": {
+        "buildTimesMs": [
+          2658,
+          2612,
+          2552
+        ],
+        "medianMs": 2612,
+        "output": {
+          "files": 505,
+          "bytes": 2608625
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 4318,
+            "htmlGzip": 1522,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 4318,
+            "totalTransferGzip": 1522
+          },
+          "post": {
+            "htmlRaw": 3879,
+            "htmlGzip": 2061,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 3879,
+            "totalTransferGzip": 2061
+          },
+          "blog": {
+            "htmlRaw": 448774,
+            "htmlGzip": 17651,
+            "jsCount": 3,
+            "jsRaw": 222033,
+            "jsGzip": 69533,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 670807,
+            "totalTransferGzip": 87184
+          }
+        }
+      },
+      "next": {
+        "buildTimesMs": [
+          5208,
+          5042,
+          5028
+        ],
+        "medianMs": 5042,
+        "output": {
+          "files": 2024,
+          "bytes": 13272292
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 11797,
+            "htmlGzip": 2751,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 585085,
+            "totalTransferGzip": 179630
+          },
+          "post": {
+            "htmlRaw": 11422,
+            "htmlGzip": 3458,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 584710,
+            "totalTransferGzip": 180337
+          },
+          "blog": {
+            "htmlRaw": 396280,
+            "htmlGzip": 16853,
+            "jsCount": 7,
+            "jsRaw": 573231,
+            "jsGzip": 177017,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 971034,
+            "totalTransferGzip": 194542
+          }
+        }
+      }
+    },
+    {
+      "postCount": 1000,
+      "astro": {
+        "buildTimesMs": [
+          3206,
+          3289,
+          3157
+        ],
+        "medianMs": 3206,
+        "output": {
+          "files": 1005,
+          "bytes": 4982626
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 4318,
+            "htmlGzip": 1522,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 4318,
+            "totalTransferGzip": 1522
+          },
+          "post": {
+            "htmlRaw": 3879,
+            "htmlGzip": 2061,
+            "jsCount": 0,
+            "jsRaw": 0,
+            "jsGzip": 0,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 3879,
+            "totalTransferGzip": 2061
+          },
+          "blog": {
+            "htmlRaw": 889275,
+            "htmlGzip": 29207,
+            "jsCount": 3,
+            "jsRaw": 222033,
+            "jsGzip": 69533,
+            "cssCount": 0,
+            "cssRaw": 0,
+            "cssGzip": 0,
+            "totalTransferRaw": 1111308,
+            "totalTransferGzip": 98740
+          }
+        }
+      },
+      "next": {
+        "buildTimesMs": [
+          7253,
+          7516,
+          7750
+        ],
+        "medianMs": 7516,
+        "output": {
+          "files": 4024,
+          "bytes": 25900793
+        },
+        "pages": {
+          "home": {
+            "htmlRaw": 11797,
+            "htmlGzip": 2754,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 585085,
+            "totalTransferGzip": 179633
+          },
+          "post": {
+            "htmlRaw": 11422,
+            "htmlGzip": 3461,
+            "jsCount": 6,
+            "jsRaw": 571765,
+            "jsGzip": 176207,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 584710,
+            "totalTransferGzip": 180340
+          },
+          "blog": {
+            "htmlRaw": 784781,
+            "htmlGzip": 28134,
+            "jsCount": 7,
+            "jsRaw": 573231,
+            "jsGzip": 177017,
+            "cssCount": 1,
+            "cssRaw": 1523,
+            "cssGzip": 672,
+            "totalTransferRaw": 1359535,
+            "totalTransferGzip": 205823
+          }
+        }
+      }
+    }
+  ]
+}

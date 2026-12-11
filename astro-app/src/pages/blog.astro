@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleFilter from '../components/ArticleFilter.jsx';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('posts'))
+  .sort((a, b) => b.data.pubDate.localeCompare(a.data.pubDate))
+  .map((p) => ({
+    slug: p.id,
+    title: p.data.title,
+    pubDate: p.data.pubDate,
+    category: p.data.category,
+    description: p.data.description,
+  }));
+---
+<BaseLayout title="ブログ記事一覧">
+  <h1>ブログ記事一覧</h1>
+  <p>カテゴリ絞り込みとキーワード検索ができる一覧ページです。</p>
+  <ArticleFilter client:load posts={posts} />
+</BaseLayout>

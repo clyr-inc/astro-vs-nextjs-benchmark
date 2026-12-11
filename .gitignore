@@ -1,0 +1,10 @@
+node_modules/
+astro-app/.astro/
+astro-app/dist/
+astro-app/src/content/posts/
+next-app/.next/
+next-app/out/
+next-app/content/posts/
+.DS_Store
+.env
+.env.*
